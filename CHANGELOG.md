@@ -1,3 +1,25 @@
+# ReplayForge 0.10.0
+
+## Russian
+
+**Что нового:**
+- Добавлен выбор формата экспорта: MP4, MKV и MP3.
+- Теперь можно сохранять только звук из видео с учётом обрезки, выбранных дорожек и настроек аудио.
+- Добавлено всплывающее уведомление о выходе новой версии.
+- В верхней части приложения и меню трея теперь отображается доступное обновление с номером версии.
+- Текущая версия приложения отображается в заголовке окна.
+- Исправлена читаемость всплывающих подсказок при использовании светлой темы Windows.
+
+## English
+
+**What's new:**
+- Added export format selection: MP4, MKV and MP3.
+- You can now export audio only, preserving trimming, selected tracks and audio adjustments.
+- Added a pop-up notification when a new version is available.
+- Available updates and their version numbers are now displayed in the application header and system tray menu.
+- The current application version is now displayed in the window title.
+- Fixed tooltip readability when using the Windows light theme.
+
 # ReplayForge 0.8.4
 
 ## Russian
